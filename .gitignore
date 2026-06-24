@@ -1,0 +1,9 @@
+# Encrypted vault files — keep secrets out of the repo
+*.vault
+secrets.vault
+
+# Half-written vault from an interrupted atomic save
+*.vault.tmp
+
+# macOS cruft
+.DS_Store
